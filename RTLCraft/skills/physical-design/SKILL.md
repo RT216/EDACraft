@@ -1,3 +1,9 @@
+---
+name: rtlcraft-physical-design-reference
+description: This reference skill should be used when the user asks about RTLCraft physical-design roadmap material, floorplanning, placement, routing, DFT, DRC, LVS, STA, or signoff-related notes.
+version: 0.1.0
+---
+
 # physical-design — Placement, Routing & Signoff
 
 ## Overview

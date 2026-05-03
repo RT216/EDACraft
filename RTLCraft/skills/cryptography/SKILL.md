@@ -1,3 +1,9 @@
+---
+name: rtlcraft-cryptography-reference
+description: This reference skill should be used when the user asks about RTLCraft cryptography examples, stream ciphers, block ciphers, ChaCha20, post-quantum crypto primitives, or secure datapath reference designs.
+version: 0.1.0
+---
+
 # cryptography — Encryption, Decryption & Security Primitives
 
 ## Overview

@@ -1,3 +1,9 @@
+---
+name: rtlcraft-gpgpu-reference
+description: This reference skill should be used when the user asks about RTLCraft GPGPU reference material, SIMT cores, shader cores, warp schedulers, memory coalescing, GPU runtime examples, or implemented GPGPU modules.
+version: 0.1.0
+---
+
 # gpgpu — General Purpose GPU Cores
 
 ## Overview

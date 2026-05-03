@@ -1,3 +1,9 @@
+---
+name: rtlcraft-codec-reference
+description: This reference skill should be used when the user asks about RTLCraft codec examples, encoders, decoders, line codes, 8b10b decoding, entropy coding, compression, or decompression reference designs.
+version: 0.1.0
+---
+
 # codec — Encoders, Decoders & Line Codes
 
 ## Overview

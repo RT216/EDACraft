@@ -1,3 +1,9 @@
+---
+name: rtlcraft-image-reference
+description: This reference skill should be used when the user asks about RTLCraft image-processing reference material, ISP pipelines, image filtering, resize or rotate blocks, DCT, computer vision hardware, or roadmap notes.
+version: 0.1.0
+---
+
 # image — Image Signal Processing (ISP) & Computer Vision
 
 ## Overview

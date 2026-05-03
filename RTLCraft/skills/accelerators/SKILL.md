@@ -1,3 +1,9 @@
+---
+name: rtlcraft-accelerators-reference
+description: This reference skill should be used when the user asks about RTLCraft accelerator design notes, domain-specific accelerator examples, ML inference accelerators, signal-processing accelerators, or accelerator roadmap material.
+version: 0.1.0
+---
+
 # accelerators — Domain-Specific Hardware Accelerators
 
 ## Overview

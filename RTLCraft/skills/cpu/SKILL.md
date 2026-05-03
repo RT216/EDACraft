@@ -1,3 +1,9 @@
+---
+name: rtlcraft-cpu-reference
+description: This reference skill should be used when the user asks about RTLCraft CPU reference material, processor cores, RISC-V notes, ALUs, branch predictors, caches, or BOOM-style implementations under the CPU tree.
+version: 0.1.0
+---
+
 # cpu — Processor Cores & Subsystems
 
 ## Overview

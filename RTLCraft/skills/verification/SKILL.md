@@ -1,3 +1,9 @@
+---
+name: rtlcraft-verification-reference
+description: This reference skill should be used when the user asks about RTLCraft verification references, debug tools, testbench patterns, Python simulation, VCD dumping, hierarchical probing, or formal-verification helper notes.
+version: 0.1.0
+---
+
 # verification — Debug, Testbench & Simulation
 
 ## Overview

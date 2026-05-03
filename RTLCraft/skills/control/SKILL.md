@@ -1,3 +1,9 @@
+---
+name: rtlcraft-control-reference
+description: This reference skill should be used when the user asks about RTLCraft control logic examples, FSMs, counters, schedulers, pipeline control, traffic-light examples, or control datapath orchestration.
+version: 0.1.0
+---
+
 # control — Control Logic, FSM & Scheduling
 
 ## Overview

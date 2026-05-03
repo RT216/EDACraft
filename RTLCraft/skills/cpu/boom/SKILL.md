@@ -1,3 +1,9 @@
+---
+name: rtlcraft-boom-reference
+description: This reference skill should be used when the user asks about the RTLCraft BOOM-style out-of-order RISC-V processor, frontend, rename, reservation station, physical register file, execution units, LSU, ROB, or BOOMCore.
+version: 0.1.0
+---
+
 # BOOM-Style Out-of-Order RISC-V Processor (rtlgen)
 
 This directory contains a **simplified, educational implementation** of a BOOM-style

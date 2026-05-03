@@ -1,3 +1,9 @@
+---
+name: rtlcraft-synthesis-reference
+description: This reference skill should be used when the user asks about RTLCraft synthesis examples, ABC integration, BLIF flows, technology mapping, timing analysis, area estimation, or synthesis reference scripts.
+version: 0.1.0
+---
+
 # synthesis — Logic Synthesis & Technology Mapping
 
 ## Overview

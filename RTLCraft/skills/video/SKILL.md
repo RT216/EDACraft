@@ -1,3 +1,9 @@
+---
+name: rtlcraft-video-reference
+description: This reference skill should be used when the user asks about RTLCraft video-processing reference material, video codecs, display pipelines, HDMI, DisplayPort, MIPI DSI, or roadmap notes.
+version: 0.1.0
+---
+
 # video — Video Codecs & Display Pipelines
 
 ## Overview

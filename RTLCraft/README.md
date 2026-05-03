@@ -251,6 +251,35 @@ Built-in iverilog macro expansion + SV syntax repair (`for (integer ...)`, `i++`
 
 ---
 
+## Claude Code Plugin Usage
+
+`RTLCraft/` is also a Claude Code skills plugin root. Test it locally with:
+
+```bash
+cc --plugin-dir /path/to/RTLCraft
+```
+
+Primary workflow skills:
+
+- `rtlcraft-design` — design or modify synthesizable RTLCraft Python RTL.
+- `rtlcraft-sim-debug` — simulate, debug, trace, and validate behavior in Python.
+- `rtlcraft-generate-artifacts` — generate Verilog/SystemVerilog, lint reports, UVM, cocotb, VIP, or RAL artifacts.
+- `rtlcraft-ppa-synthesis` — run PPA analysis, BLIF/ABC synthesis, and library/netlist-oriented checks.
+- `rtlcraft-verilog-import` — import or migrate Verilog/SystemVerilog into RTLCraft Python DSL.
+- `rtlcraft-components-protocols` — choose existing components, RAM wrappers, pipelines, and protocol bundles.
+- `rtlcraft-domain-examples` — find and adapt existing RTLCraft reference designs.
+
+Recommended Claude Code flow:
+
+1. Implement or modify the RTLCraft Python DSL design.
+2. Simulate and debug with `rtlgen.Simulator` in Python.
+3. Run PPA or synthesis checks when requested.
+4. Generate Verilog/SystemVerilog, UVM, cocotb, or other artifacts at the end.
+
+Run examples and smoke checks from the RTLCraft root. Prefer `uv run` for Python commands; optional workflows may require `pyverilog`, `numpy`, `iverilog`, or the external `abc` binary.
+
+---
+
 ## Skills Directory
 
 `skills/` is RTLCraft's **hardware design reference library**, collecting reusable domain-specific modules and tutorials:
@@ -318,9 +347,10 @@ RTLCraft/
 │   ├── cryptography/
 │   ├── gpgpu/
 │   └── ...
-├── pyRTL.md                  # Complete API specification
-├── README_CN.md              # Chinese version
 ├── README.md                 # This file (English)
+├── README_CN.md              # Chinese version
+├── RTLGEN.md                 # Complete API and workflow documentation
+├── RTLGEN_CN.md              # Chinese API and workflow documentation
 └── LICENSE                   # License
 ```
 

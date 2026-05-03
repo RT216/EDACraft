@@ -2,11 +2,25 @@
 
 ## Overview
 
-This directory collects reusable hardware design modules, tutorials, and domain-specific reference designs built on the **rtlgen** framework. Each sub-directory is a self-contained skill area with its own `SKILL.md`, Python source files, and design documentation.
+This directory collects Claude Code workflow skills plus reusable hardware design modules, tutorials, and domain-specific reference designs built on the **rtlgen** framework.
+
+The `rtlcraft-*` directories are the primary Claude Code entry points. The existing domain directories remain reference material with their own `SKILL.md`, Python source files, and design documentation.
 
 All modules are parameterizable Python generators that produce synthesizable Verilog / SystemVerilog via `rtlgen.VerilogEmitter`, and can be cycle-accurately simulated with `rtlgen.Simulator`.
 
-## Directory Index
+## Claude Code Workflow Skills
+
+| Skill | Path | Use case |
+|-------|------|----------|
+| `rtlcraft-design` | [`rtlcraft-design/`](rtlcraft-design/SKILL.md) | Design or modify synthesizable RTLCraft Python RTL |
+| `rtlcraft-sim-debug` | [`rtlcraft-sim-debug/`](rtlcraft-sim-debug/SKILL.md) | Simulate, debug, trace, and validate RTLCraft designs in Python |
+| `rtlcraft-generate-artifacts` | [`rtlcraft-generate-artifacts/`](rtlcraft-generate-artifacts/SKILL.md) | Generate Verilog/SystemVerilog, lint reports, UVM, cocotb, VIP, or RAL artifacts |
+| `rtlcraft-ppa-synthesis` | [`rtlcraft-ppa-synthesis/`](rtlcraft-ppa-synthesis/SKILL.md) | Run PPA analysis, BLIF/ABC synthesis, Liberty/LEF/netlist-oriented checks |
+| `rtlcraft-verilog-import` | [`rtlcraft-verilog-import/`](rtlcraft-verilog-import/SKILL.md) | Import or migrate Verilog/SystemVerilog into RTLCraft Python DSL |
+| `rtlcraft-components-protocols` | [`rtlcraft-components-protocols/`](rtlcraft-components-protocols/SKILL.md) | Choose existing RTLCraft components, RAM wrappers, pipelines, and protocol bundles |
+| `rtlcraft-domain-examples` | [`rtlcraft-domain-examples/`](rtlcraft-domain-examples/SKILL.md) | Find and adapt existing RTLCraft reference designs |
+
+## Domain Reference Skills
 
 | # | Category | Path | Description |
 |---|----------|------|-------------|
@@ -71,7 +85,9 @@ from rtlgen import FSM, SyncFIFO, BarrelShifter
 
 ## Adding a New Skill
 
-1. Create a new directory under `skills/<category>/`
+For Claude Code workflow guidance, create a directory named `skills/rtlcraft-<workflow>/` with a `SKILL.md` that includes YAML frontmatter (`name`, `description`, and optional `version`). For domain reference material, create or update the relevant domain directory and keep the trigger description narrow so it does not compete with the workflow skills.
+
+1. Create a new directory under `skills/<category>/`.
 2. Add a `SKILL.md` explaining the design domain, key modules, and usage.
 3. Place Python source files alongside the `SKILL.md`.
 4. Update this `skills.md` index table.
@@ -79,5 +95,5 @@ from rtlgen import FSM, SyncFIFO, BarrelShifter
 ## Related Documentation
 
 - `README.md` — Project overview
-- `pyRTL.md` — RTL generation DSL specification
+- `RTLGEN.md` — RTL generation DSL and workflow documentation
 - `rtlgen/pipeline.py` — Pipeline primitives (`ShiftReg`, `ValidPipe`, `DebugProbe`)

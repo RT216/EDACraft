@@ -1,3 +1,9 @@
+---
+name: rtlcraft-npu-reference
+description: This reference skill should be used when the user asks about RTLCraft NPU reference material, neural accelerators, systolic arrays, tensor cores, quantization engines, or implemented NPU modules under the RTLCraft tree.
+version: 0.1.0
+---
+
 # npu — Neural Processing Units
 
 ## Overview

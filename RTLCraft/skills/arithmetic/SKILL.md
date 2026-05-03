@@ -1,3 +1,9 @@
+---
+name: rtlcraft-arithmetic-reference
+description: This reference skill should be used when the user asks about RTLCraft arithmetic datapath examples, Montgomery or Karatsuba multipliers, SHA3 or Keccak pipelines, FP8 ALUs, or existing arithmetic reference designs.
+version: 0.1.0
+---
+
 # arithmetic — Arithmetic Units & Datapath Designs
 
 ## Overview

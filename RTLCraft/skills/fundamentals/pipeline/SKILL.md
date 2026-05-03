@@ -1,3 +1,9 @@
+---
+name: rtlcraft-pipeline-reference
+description: This reference skill should be used when the user asks about RTLCraft pipeline primitives, delay matching, shift registers, valid-gated pipelines, DebugProbe, or cross-module pipeline timing notes.
+version: 0.1.0
+---
+
 # pipeline — Pipeline Primitives & Delay-Matching
 
 ## Overview

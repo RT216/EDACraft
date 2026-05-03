@@ -1,3 +1,9 @@
+---
+name: rtlcraft-memory-storage-reference
+description: This reference skill should be used when the user asks about RTLCraft memory and storage reference material, SRAM controllers, caches, DMA, storage interfaces, or roadmap notes.
+version: 0.1.0
+---
+
 # memory-storage — SRAM, Cache & Storage Controllers
 
 ## Overview

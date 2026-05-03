@@ -1,3 +1,9 @@
+---
+name: rtlcraft-fundamentals-reference
+description: This reference skill should be used when the user asks about RTLCraft fundamentals, tutorials, standard library components, FSMs, FIFOs, arbiters, RAM examples, simulation demos, or basic rtlgen API usage.
+version: 0.1.0
+---
+
 # fundamentals — Standard Library & Basic Tutorials
 
 ## Overview
