@@ -1,0 +1,6 @@
+MXFP8 artifact generation report
+RTL: generated with VerilogEmitter.emit_design(MXFP8AcceleratorTop)
+UVM: generated with UVMEmitter.emit_full_testbench(MXFP8AcceleratorTop)
+cocotb: generated with CocotbEmitter.emit_full_cocotb(MXFP8AcceleratorTop)
+External simulator: not run by this script
+Synthesis/PPA: not run by this script
